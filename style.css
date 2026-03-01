@@ -1,0 +1,95 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:#f2f4f8;
+}
+
+/* NAVBAR (FLEXBOX) */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#1e3a8a;
+    color:white;
+    padding:15px 30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+/* FORM BOX */
+.box{
+    width:300px;
+    margin:50px auto;
+    background:white;
+    padding:25px;
+    border-radius:8px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+input{
+    margin:10px 0;
+    padding:10px;
+}
+
+button{
+    padding:10px;
+    background:#1e3a8a;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+/* CATALOG (GRID) */
+.catalog{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    padding:40px;
+}
+
+.book{
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:8px;
+    box-shadow:0 0 8px rgba(0,0,0,0.1);
+}
+
+.book img{
+    width:100%;
+}
+
+/* CART */
+.cart-item{
+    display:flex;
+    justify-content:space-between;
+    margin:15px 0;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+    text-align:center;
+}
+
+.box{
+    width:90%;
+}
+}
